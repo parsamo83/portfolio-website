@@ -13,13 +13,15 @@ export function Monogram({ initials }: { initials: string }) {
   );
 }
 
-export default function WorkSection({ lang }: { lang: Lang }) {
-  const { work, ui } = getResume(lang);
+export default function WorkSection({ lang, group = "work" }: { lang: Lang; group?: "work" | "volunteering" }) {
+  const resume = getResume(lang);
+  const { ui } = resume;
+  const work = resume[group];
 
   return (
     <div className="flex flex-col gap-6">
-      <h2 id="work-h" className="heading">
-        {ui.headings.work}
+      <h2 id={`${group}-h`} className="heading">
+        {ui.headings[group]}
       </h2>
       <ol className="flex flex-col gap-8">
         {work.map((job) => (

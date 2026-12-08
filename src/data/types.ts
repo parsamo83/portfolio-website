@@ -51,6 +51,8 @@ export type Resume = {
   contact: { languages: string; pitch: string };
   work: Work[];
   education: Education[];
+  /** Same fields as `work`, shown in its own section after education. */
+  volunteering: Work[];
   skills: {
     /** Skills used in real work, each with the project that shows it. */
     used: { name: string; usedIn: Place[] }[];
@@ -67,7 +69,7 @@ export type Resume = {
     /** Label of the button that opens the CV PDF in public/cv/. */
     cv: string;
     portraitAlt: string;
-    headings: { about: string; work: string; education: string; skills: string; projects: string; contact: string };
+    headings: { about: string; work: string; education: string; volunteering: string; skills: string; projects: string; contact: string };
     coursework: string;
     skillsIntro: string;
     skillsUsed: string;

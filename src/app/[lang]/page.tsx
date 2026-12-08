@@ -83,6 +83,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       <section id="work" aria-labelledby="work-h" className="flex flex-col gap-12">
         <WorkSection lang={lang} />
         <EducationSection lang={lang} />
+        <WorkSection lang={lang} group="volunteering" />
       </section>
 
       <SkillsSection lang={lang} />
