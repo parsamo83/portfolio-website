@@ -52,7 +52,7 @@ const en: Resume = {
     "Hi! I study computer engineering in Duisburg and build websites and apps end to end, from the database to the way a button springs back when you let go.",
   availability: "Open to working student roles",
   summary:
-    "I'm in my seventh semester of Computer Engineering (Software) at the University of Duisburg-Essen. This year I redesigned and rebuilt the website of [Turbine Tech GmbH](#p-turbinetech) during my internship, and I'm building [LoudPin](#p-loudpin), a concert finder app, with Armia Farzadmanesh. Last winter I tutored the university's object-oriented programming course in C++. Outside of code I volunteer with AIESEC Düsseldorf, connecting companies in the region with international interns.",
+    "I'm in my seventh semester of Computer Engineering (Software) at the University of Duisburg-Essen. Right now I'm an intern at Turbine Casting in Le Creusot, France, automating the correlation of inspection data with Excel, Power Query and Python. Earlier this year I redesigned and rebuilt the website of [Turbine Tech GmbH](#p-turbinetech) during my internship there, and I'm building [LoudPin](#p-loudpin), a concert finder app, with Armia Farzadmanesh. Last winter I tutored the university's object-oriented programming course in C++. Outside of code I volunteer with AIESEC Düsseldorf, connecting companies in the region with international interns, and I'm a member of teamGLOBAL.",
   location: "Duisburg, Germany",
   contact: {
     languages: "English C1, German B2",
@@ -61,6 +61,18 @@ const en: Resume = {
   },
 
   work: [
+    {
+      company: "Turbine Casting",
+      initials: "TC",
+      title: "Data Analyst, Le Creusot, France",
+      kind: "Internship",
+      dates: "Oct 2026 – Jan 2027",
+      bullets: [
+        "Automate the correlation of inspection data across the manufacturing process with Excel and Power Query, starting with dimensional data.",
+        "Follow the Lean Six Sigma DMAIC approach to structure the work.",
+        "Build an interim data application in Python.",
+      ],
+    },
     {
       company: "Turbine Tech GmbH",
       initials: "TT",
@@ -81,8 +93,18 @@ const en: Resume = {
       kind: "Volunteer",
       dates: "Apr 2026 – now",
       bullets: [
-        "Research companies in the Düsseldorf region that could host international interns for 6 to 12 months, and find the right HR contacts with Apollo.",
+        "Research companies in the Düsseldorf region that could host international interns for 6 to 12 months, and find the right HR contacts through several channels, Apollo among them.",
         "Write personalized outreach emails and plan tasks and timelines in an international team.",
+      ],
+    },
+    {
+      company: "teamGLOBAL",
+      initials: "TG",
+      title: "Member, Germany (nationwide)",
+      kind: "Volunteer",
+      dates: "Oct 2026 – now",
+      bullets: [
+        "Attend the conferences of this nationwide youth education network, coordinated by DENK GLOBAL! in Mannheim, and advocate for climate action, sustainability and fair globalization.",
       ],
     },
     {
@@ -101,6 +123,10 @@ const en: Resume = {
       initials: "FH",
       title: "Introduction to Web Programming",
       kind: "Internship",
+      dates: "Oct 2022 – Nov 2022",
+      bullets: [
+        "Learned PHP, HTML, CSS and JavaScript and built two websites as projects, one of them the [search engine page](#p-search).",
+      ],
     },
   ],
 
@@ -108,16 +134,18 @@ const en: Resume = {
     {
       school: "University of Duisburg-Essen",
       initials: "UDE",
-      degree: "B.Sc. Computer Engineering (Software)",
-      note: "7th semester",
+      degree: "B.Sc. Computer Engineering (Software), 7th semester",
+      note: "Oct 2023 – now",
       coursework:
         "Object-oriented programming, data structures and algorithms, software architecture, databases (SQL), data visualization, modeling, computer architecture.",
     },
-    { school: "FH Aachen, Jülich", initials: "FH", degree: "Freshman Institute" },
+    { school: "FH Aachen, Jülich", initials: "FH", degree: "Freshman Institute", note: "Oct 2022 – Sep 2023" },
   ],
 
   skills: {
     used: [
+      { name: "Python", usedIn: [{ label: "Turbine Casting" }] },
+      { name: "Excel and Power Query", usedIn: [{ label: "Turbine Casting" }] },
       { name: "Laravel and PHP", usedIn: [{ label: "turbinetech.de", href: "#p-turbinetech" }] },
       { name: "React Native, Expo and TypeScript", usedIn: [{ label: "LoudPin", href: "#p-loudpin" }] },
       { name: "MySQL", usedIn: [{ label: "turbinetech.de", href: "#p-turbinetech" }] },
@@ -139,11 +167,10 @@ const en: Resume = {
       { name: "Cloudflare and Apache", usedIn: [{ label: "turbinetech.de", href: "#p-turbinetech" }] },
       { name: "C++", usedIn: [{ label: "Ray tracer", href: "#p-raytracer" }, { label: "OOP tutoring" }] },
       { name: "MATLAB", usedIn: [{ label: "Digit recognition", href: "#p-digits" }] },
-      { name: "PowerPoint and Excel", usedIn: [{ label: "Final presentation at Turbine Tech" }] },
+      { name: "PowerPoint", usedIn: [{ label: "Final presentation at Turbine Tech" }] },
     ],
     courses: [
       "Java",
-      "Python",
       "C",
       "SQL",
       "Data structures and algorithms",
@@ -171,7 +198,7 @@ const en: Resume = {
         "A concert finder for iPhone, Android and the web that I build with Armia Farzadmanesh. It shows live music around you from Ticketmaster, puts every show on a map and keeps the artists you follow close.",
       highlights: [
         "The app's design system and motion, with contrast checked in light and dark mode.",
-        "Map pins that group shows at one venue, soonest first and followed artists ahead.",
+        "Map pins that merge into one badge where shows overlap and open a list of those shows.",
         "Accounts on Supabase with email, Google and Apple, synced across devices.",
         "Layouts for every screen, from a phone's tab bar to a desktop side rail.",
       ],
@@ -192,8 +219,8 @@ const en: Resume = {
       title: "Habit and to-do tracker",
       visual: "habits",
       description:
-        "A habit and to-do tracker in a single HTML file, with no dependencies and no accounts. Tasks repeat on the weekdays you choose, and the week, month and year views show your progress. Everything stays in your browser.",
-      tags: ["JavaScript", "HTML", "CSS", "localStorage"],
+        "A habit and to-do tracker in plain JavaScript, with no dependencies and no accounts. Tasks repeat on the weekdays you choose, and streaks, the week, month and year views and a yearly heatmap show your progress. Everything stays in your browser.",
+      tags: ["JavaScript", "HTML", "CSS", "Node.js"],
       link: { label: "View on GitHub", href: "https://github.com/parsamo83/todo-app" },
     },
     {
@@ -217,8 +244,8 @@ const en: Resume = {
       title: "Search engine page",
       visual: "search",
       description:
-        "A search site with separate views for web results and images, built as a team on a third-party search engine API. Try the switch above.",
-      tags: ["Web", "Team project"],
+        "A search site with separate views for web results and images, built in a team of five on a third-party search engine API during my web programming internship at FH Aachen. Try the switch above.",
+      tags: ["Web", "Team of 5"],
     },
   ],
 
@@ -284,7 +311,7 @@ const de: Resume = {
     "Hallo! Ich studiere Computer Engineering in Duisburg und entwickle Websites und Apps von Grund auf, von der Datenbank bis zu der Art, wie ein Button zurückfedert, wenn man ihn loslässt.",
   availability: "Offen für Werkstudentenstellen",
   summary:
-    "Ich bin im siebten Semester im Studiengang Computer Engineering (Software) an der Universität Duisburg-Essen. In diesem Jahr habe ich im Praktikum die Website der [Turbine Tech GmbH](#p-turbinetech) neu gestaltet und neu aufgebaut, und gemeinsam mit Armia Farzadmanesh entwickle ich [LoudPin](#p-loudpin), eine App zum Finden von Konzerten. Im letzten Winter war ich Tutor für den Kurs Objektorientierte Programmierung in C++. Außerdem engagiere ich mich ehrenamtlich bei AIESEC Düsseldorf und bringe Unternehmen aus der Region mit internationalen Praktikantinnen und Praktikanten zusammen.",
+    "Ich bin im siebten Semester im Studiengang Computer Engineering (Software) an der Universität Duisburg-Essen. Zurzeit mache ich ein Praktikum bei Turbine Casting in Le Creusot, Frankreich, und automatisiere dort die Verknüpfung von Prüfdaten mit Excel, Power Query und Python. Anfang des Jahres habe ich im Praktikum die Website der [Turbine Tech GmbH](#p-turbinetech) neu gestaltet und neu aufgebaut, und gemeinsam mit Armia Farzadmanesh entwickle ich [LoudPin](#p-loudpin), eine App zum Finden von Konzerten. Im letzten Winter war ich Tutor für den Kurs Objektorientierte Programmierung in C++. Außerdem engagiere ich mich ehrenamtlich bei AIESEC Düsseldorf, wo ich Unternehmen aus der Region mit internationalen Praktikantinnen und Praktikanten zusammenbringe, und bin Mitglied bei teamGLOBAL.",
   location: "Duisburg, Deutschland",
   contact: {
     languages: "Englisch C1, Deutsch B2",
@@ -293,6 +320,18 @@ const de: Resume = {
   },
 
   work: [
+    {
+      company: "Turbine Casting",
+      initials: "TC",
+      title: "Datenanalyst, Le Creusot, Frankreich",
+      kind: "Praktikum",
+      dates: "10/2026 – 01/2027",
+      bullets: [
+        "Automatisierte Verknüpfung von Prüfdaten über den gesamten Fertigungsprozess mit Excel und Power Query, beginnend mit den Maßdaten.",
+        "Strukturiertes Vorgehen nach dem DMAIC-Zyklus aus Lean Six Sigma.",
+        "Entwicklung einer Übergangslösung für die Daten in Python.",
+      ],
+    },
     {
       company: "Turbine Tech GmbH",
       initials: "TT",
@@ -313,8 +352,18 @@ const de: Resume = {
       kind: "Ehrenamt",
       dates: "04/2026 – heute",
       bullets: [
-        "Recherche von Unternehmen in der Region Düsseldorf, die internationale Praktikantinnen und Praktikanten für 6 bis 12 Monate aufnehmen könnten, samt passender HR-Ansprechpersonen über Apollo.",
+        "Recherche von Unternehmen in der Region Düsseldorf, die internationale Praktikantinnen und Praktikanten für 6 bis 12 Monate aufnehmen könnten, samt passender HR-Ansprechpersonen über verschiedene Kanäle, unter anderem Apollo.",
         "Verfassen personalisierter E-Mails an HR-Ansprechpersonen sowie Planung von Aufgaben und Terminen in einem internationalen Team.",
+      ],
+    },
+    {
+      company: "teamGLOBAL",
+      initials: "TG",
+      title: "Mitglied, bundesweit",
+      kind: "Ehrenamt",
+      dates: "10/2026 – heute",
+      bullets: [
+        "Teilnahme an den Konferenzen des bundesweiten Jugendbildungsnetzwerks, koordiniert von DENK GLOBAL! in Mannheim, und Engagement für Klimaschutz, Nachhaltigkeit und eine gerechte Globalisierung.",
       ],
     },
     {
@@ -333,6 +382,10 @@ const de: Resume = {
       initials: "FH",
       title: "Einführung in die Webprogrammierung",
       kind: "Praktikum",
+      dates: "10/2022 – 11/2022",
+      bullets: [
+        "Programmierung mit PHP, HTML, CSS und JavaScript und zwei Websites als Projekte, darunter die [Suchmaschinen-Website](#p-search).",
+      ],
     },
   ],
 
@@ -340,16 +393,18 @@ const de: Resume = {
     {
       school: "Universität Duisburg-Essen",
       initials: "UDE",
-      degree: "B.Sc. Computer Engineering (Software)",
-      note: "7. Semester",
+      degree: "B.Sc. Computer Engineering (Software), 7. Semester",
+      note: "10/2023 – heute",
       coursework:
         "Objektorientierte Programmierung, Algorithmen und Datenstrukturen, Softwarearchitektur, Datenbanken (SQL), Datenvisualisierung, Modellierung, Rechnerarchitektur.",
     },
-    { school: "FH Aachen, Jülich", initials: "FH", degree: "Freshman Institute" },
+    { school: "FH Aachen, Jülich", initials: "FH", degree: "Freshman Institute", note: "10/2022 – 09/2023" },
   ],
 
   skills: {
     used: [
+      { name: "Python", usedIn: [{ label: "Turbine Casting" }] },
+      { name: "Excel und Power Query", usedIn: [{ label: "Turbine Casting" }] },
       { name: "Laravel und PHP", usedIn: [{ label: "turbinetech.de", href: "#p-turbinetech" }] },
       { name: "React Native, Expo und TypeScript", usedIn: [{ label: "LoudPin", href: "#p-loudpin" }] },
       { name: "MySQL", usedIn: [{ label: "turbinetech.de", href: "#p-turbinetech" }] },
@@ -371,11 +426,10 @@ const de: Resume = {
       { name: "Cloudflare und Apache", usedIn: [{ label: "turbinetech.de", href: "#p-turbinetech" }] },
       { name: "C++", usedIn: [{ label: "Raytracer", href: "#p-raytracer" }, { label: "OOP-Tutorium" }] },
       { name: "MATLAB", usedIn: [{ label: "Ziffernerkennung", href: "#p-digits" }] },
-      { name: "PowerPoint und Excel", usedIn: [{ label: "Abschlusspräsentation bei Turbine Tech" }] },
+      { name: "PowerPoint", usedIn: [{ label: "Abschlusspräsentation bei Turbine Tech" }] },
     ],
     courses: [
       "Java",
-      "Python",
       "C",
       "SQL",
       "Algorithmen und Datenstrukturen",
@@ -403,7 +457,7 @@ const de: Resume = {
         "Eine Konzert-App für iPhone, Android und das Web, die ich gemeinsam mit Armia Farzadmanesh entwickle. Sie zeigt Live-Musik in der Nähe auf Basis von Ticketmaster-Daten, stellt jede Show auf einer Karte dar und behält die Acts im Blick, denen man folgt.",
       highlights: [
         "Das Designsystem und die Animationen der App, mit geprüftem Kontrast im hellen und dunklen Modus.",
-        "Kartenpins, die Shows am selben Ort bündeln, mit der nächsten Show zuerst und gefolgten Acts vorne.",
+        "Kartenpins, die sich bei überlappenden Shows zu einem Badge zusammenfassen und eine Liste dieser Shows öffnen.",
         "Konten über Supabase mit E-Mail, Google und Apple, synchronisiert über alle Geräte.",
         "Layouts für jede Bildschirmgröße, von der Tab-Leiste am Handy bis zur Seitenleiste am Desktop.",
       ],
@@ -424,8 +478,8 @@ const de: Resume = {
       title: "Habit- und To-do-Tracker",
       visual: "habits",
       description:
-        "Ein Habit- und To-do-Tracker in einer einzigen HTML-Datei, ohne Abhängigkeiten und ohne Konto. Aufgaben wiederholen sich an den gewählten Wochentagen, und die Ansichten für Woche, Monat und Jahr zeigen den Fortschritt. Alles bleibt im Browser.",
-      tags: ["JavaScript", "HTML", "CSS", "localStorage"],
+        "Ein Habit- und To-do-Tracker in reinem JavaScript, ohne Abhängigkeiten und ohne Konto. Aufgaben wiederholen sich an den gewählten Wochentagen, und Streaks, die Ansichten für Woche, Monat und Jahr sowie eine Jahres-Heatmap zeigen den Fortschritt. Alles bleibt im Browser.",
+      tags: ["JavaScript", "HTML", "CSS", "Node.js"],
       link: { label: "Auf GitHub ansehen", href: "https://github.com/parsamo83/todo-app" },
     },
     {
@@ -449,8 +503,8 @@ const de: Resume = {
       title: "Suchmaschinen-Website",
       visual: "search",
       description:
-        "Eine Suchseite mit getrennten Ansichten für Web-Ergebnisse und Bilder, im Team auf Basis einer Suchmaschinen-API gebaut. Probieren Sie den Schalter oben aus.",
-      tags: ["Web", "Teamprojekt"],
+        "Eine Suchseite mit getrennten Ansichten für Web-Ergebnisse und Bilder, im Fünferteam während meines Webprogrammierungs-Praktikums an der FH Aachen auf Basis einer Suchmaschinen-API gebaut. Probieren Sie den Schalter oben aus.",
+      tags: ["Web", "Fünferteam"],
     },
   ],
 
