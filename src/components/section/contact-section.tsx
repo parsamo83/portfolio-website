@@ -28,6 +28,15 @@ export default function ContactSection({ lang }: { lang: Lang }) {
             <Icons.linkedin className="size-4" />
             {ui.messageOnLinkedIn}
           </a>
+          <a
+            href={PROFILE.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-11 items-center gap-2 font-semibold text-fg underline decoration-signal decoration-2 underline-offset-4"
+          >
+            <Icons.github className="size-4" />
+            GitHub
+          </a>
           <span className="inline-flex items-center gap-1.5">
             <MapPin className="size-4" strokeWidth={1.8} aria-hidden="true" />
             {location}

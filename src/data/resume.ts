@@ -32,6 +32,7 @@ export const PROFILE = {
   avatarUrl: "/me.jpg",
   email: "motamedparsa2005@gmail.com",
   linkedin: "https://www.linkedin.com/in/parsa-motamed-7036b1273",
+  github: "https://github.com/parsamo83",
   /**
    * Postal address for the Impressum (legal notice), one line per entry, for
    * example ["Musterstraße 1", "47057 Duisburg", "Deutschland"]. German law
@@ -52,7 +53,7 @@ const en: Resume = {
     "Hi! I study computer engineering in Duisburg and build websites and apps end to end, from the database to the way a button springs back when you let go.",
   availability: "Open to working student roles",
   summary:
-    "I'm in my seventh semester of Computer Engineering (Software) at the University of Duisburg-Essen. Right now I'm an intern at Turbine Casting in Le Creusot, France, automating the correlation of inspection data with Excel, Power Query and Python. Earlier this year I redesigned and rebuilt the website of [Turbine Tech GmbH](#p-turbinetech) during my internship there, and I'm building [LoudPin](#p-loudpin), a concert finder app, with Armia Farzadmanesh. Last winter I tutored the university's object-oriented programming course in C++. Outside of code I volunteer with AIESEC Düsseldorf, connecting companies in the region with international interns, and I'm a member of teamGLOBAL.",
+    "I'm in my seventh semester of Computer Engineering (Software) at the University of Duisburg-Essen. Right now I'm an intern at [Turbine Casting](https://www.turbine-casting.com/) in Le Creusot, France, automating the correlation of inspection data with Excel, Power Query and Python. Earlier this year I redesigned and rebuilt the website of [Turbine Tech GmbH](#p-turbinetech) during my internship there, and I'm building [LoudPin](#p-loudpin), a concert finder app, with Armia Farzadmanesh. Last winter I tutored the university's object-oriented programming course in C++. Outside of code I volunteer with AIESEC Düsseldorf, connecting companies in the region with international interns, and I'm a member of teamGLOBAL.",
   location: "Duisburg, Germany",
   contact: {
     languages: "English C1, German B2",
@@ -82,6 +83,7 @@ const en: Resume = {
       bullets: [
         "Redesigned and rebuilt the company website, [turbinetech.de](https://turbinetech.de), from the ground up and delivered it independently within three months.",
         "Built it in Laravel/PHP and MySQL with HTML, CSS and JavaScript: localization, template caching and an admin panel.",
+        "Upgraded the site from PHP 7.4 to PHP 8.4 and updated Laravel along with it.",
         "Moved the domain's DNS from DomainFactory to Cloudflare, replaced the image CAPTCHA with Cloudflare Turnstile and set up email routing for the contact form.",
         "Prepared the final presentation of the project results for company leadership.",
       ],
@@ -91,7 +93,7 @@ const en: Resume = {
       initials: "AI",
       title: "International Global Talent Associate",
       kind: "Volunteer",
-      dates: "Apr 2026 – now",
+      dates: "Apr 2026 – Dec 2026",
       bullets: [
         "Research companies in the Düsseldorf region that could host international interns for 6 to 12 months, and find the right HR contacts through several channels, Apollo among them.",
         "Write personalized outreach emails and plan tasks and timelines in an international team.",
@@ -311,7 +313,7 @@ const de: Resume = {
     "Hallo! Ich studiere Computer Engineering in Duisburg und entwickle Websites und Apps von Grund auf, von der Datenbank bis zu der Art, wie ein Button zurückfedert, wenn man ihn loslässt.",
   availability: "Offen für Werkstudentenstellen",
   summary:
-    "Ich bin im siebten Semester im Studiengang Computer Engineering (Software) an der Universität Duisburg-Essen. Zurzeit mache ich ein Praktikum bei Turbine Casting in Le Creusot, Frankreich, und automatisiere dort die Verknüpfung von Prüfdaten mit Excel, Power Query und Python. Anfang des Jahres habe ich im Praktikum die Website der [Turbine Tech GmbH](#p-turbinetech) neu gestaltet und neu aufgebaut, und gemeinsam mit Armia Farzadmanesh entwickle ich [LoudPin](#p-loudpin), eine App zum Finden von Konzerten. Im letzten Winter war ich Tutor für den Kurs Objektorientierte Programmierung in C++. Außerdem engagiere ich mich ehrenamtlich bei AIESEC Düsseldorf, wo ich Unternehmen aus der Region mit internationalen Praktikantinnen und Praktikanten zusammenbringe, und bin Mitglied bei teamGLOBAL.",
+    "Ich bin im siebten Semester im Studiengang Computer Engineering (Software) an der Universität Duisburg-Essen. Zurzeit mache ich ein Praktikum bei [Turbine Casting](https://www.turbine-casting.com/) in Le Creusot, Frankreich, und automatisiere dort die Verknüpfung von Prüfdaten mit Excel, Power Query und Python. Anfang des Jahres habe ich im Praktikum die Website der [Turbine Tech GmbH](#p-turbinetech) neu gestaltet und neu aufgebaut, und gemeinsam mit Armia Farzadmanesh entwickle ich [LoudPin](#p-loudpin), eine App zum Finden von Konzerten. Im letzten Winter war ich Tutor für den Kurs Objektorientierte Programmierung in C++. Außerdem engagiere ich mich ehrenamtlich bei AIESEC Düsseldorf, wo ich Unternehmen aus der Region mit internationalen Praktikantinnen und Praktikanten zusammenbringe, und bin Mitglied bei teamGLOBAL.",
   location: "Duisburg, Deutschland",
   contact: {
     languages: "Englisch C1, Deutsch B2",
@@ -341,6 +343,7 @@ const de: Resume = {
       bullets: [
         "Eigenständige Neugestaltung und kompletter Neuaufbau der Firmenwebsite [turbinetech.de](https://turbinetech.de) in drei Monaten.",
         "Entwicklung mit Laravel/PHP und MySQL sowie HTML, CSS und JavaScript, inklusive Lokalisierung, Template-Caching und Admin-Bereich.",
+        "Upgrade der Website von PHP 7.4 auf PHP 8.4, inklusive Aktualisierung von Laravel.",
         "Umzug der DNS-Verwaltung von DomainFactory zu Cloudflare, Ersatz des alten Bild-CAPTCHAs durch Cloudflare Turnstile und Einrichtung des E-Mail-Routings für das Kontaktformular.",
         "Aufbereitung der Projektergebnisse in einer Abschlusspräsentation für die Führungsebene.",
       ],
@@ -350,7 +353,7 @@ const de: Resume = {
       initials: "AI",
       title: "International Global Talent Associate",
       kind: "Ehrenamt",
-      dates: "04/2026 – heute",
+      dates: "04/2026 – 12/2026",
       bullets: [
         "Recherche von Unternehmen in der Region Düsseldorf, die internationale Praktikantinnen und Praktikanten für 6 bis 12 Monate aufnehmen könnten, samt passender HR-Ansprechpersonen über verschiedene Kanäle, unter anderem Apollo.",
         "Verfassen personalisierter E-Mails an HR-Ansprechpersonen sowie Planung von Aufgaben und Terminen in einem internationalen Team.",

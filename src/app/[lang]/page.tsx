@@ -55,6 +55,10 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
                 <Icons.linkedin />
                 LinkedIn
               </a>
+              <a className="btn btn-secondary" href={PROFILE.github} target="_blank" rel="noopener noreferrer">
+                <Icons.github />
+                GitHub
+              </a>
             </div>
           </div>
         </div>
