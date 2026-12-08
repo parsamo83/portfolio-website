@@ -56,7 +56,7 @@ const en: Resume = {
     "I'm in my seventh semester of Computer Engineering (Software) at the University of Duisburg-Essen. Right now I'm an intern at [Turbine Casting](https://www.turbine-casting.com/) in Le Creusot, France, automating the correlation of inspection data with Excel, Power Query and Python. Earlier this year I redesigned and rebuilt the website of [Turbine Tech GmbH](#p-turbinetech) during my internship there, and I'm building [LoudPin](#p-loudpin), a concert finder app, with Armia Farzadmanesh. Last winter I tutored the university's object-oriented programming course in C++. Outside of code I volunteer with AIESEC Düsseldorf, connecting companies in the region with international interns, and I'm a member of teamGLOBAL.",
   location: "Duisburg, Germany",
   contact: {
-    languages: "English C1, German B2",
+    languages: "Persian (native), English C1, German B2",
     pitch:
       "I'm looking for a working student role in software or web development, starting January 2027. Email is the quickest way to reach me.",
   },
@@ -184,6 +184,7 @@ const en: Resume = {
     certificates:
       "Power BI Fundamentals, Excel and Microsoft Azure (DataCamp); Java, C++, and Git and GitHub (Codecademy).",
     languages: [
+      { name: "Persian", label: "Native" },
       { name: "English", level: "C1", label: "professional" },
       { name: "German", level: "B2", label: "conversational" },
     ],
@@ -254,6 +255,7 @@ const en: Resume = {
   ui: {
     skipToContent: "Skip to content",
     getInTouch: "Get in touch",
+    cv: "CV (PDF)",
     portraitAlt: "Portrait of Parsa Motamed",
     headings: {
       about: "About",
@@ -316,7 +318,7 @@ const de: Resume = {
     "Ich bin im siebten Semester im Studiengang Computer Engineering (Software) an der Universität Duisburg-Essen. Zurzeit mache ich ein Praktikum bei [Turbine Casting](https://www.turbine-casting.com/) in Le Creusot, Frankreich, und automatisiere dort die Verknüpfung von Prüfdaten mit Excel, Power Query und Python. Anfang des Jahres habe ich im Praktikum die Website der [Turbine Tech GmbH](#p-turbinetech) neu gestaltet und neu aufgebaut, und gemeinsam mit Armia Farzadmanesh entwickle ich [LoudPin](#p-loudpin), eine App zum Finden von Konzerten. Im letzten Winter war ich Tutor für den Kurs Objektorientierte Programmierung in C++. Außerdem engagiere ich mich ehrenamtlich bei AIESEC Düsseldorf, wo ich Unternehmen aus der Region mit internationalen Praktikantinnen und Praktikanten zusammenbringe, und bin Mitglied bei teamGLOBAL.",
   location: "Duisburg, Deutschland",
   contact: {
-    languages: "Englisch C1, Deutsch B2",
+    languages: "Persisch (Muttersprache), Englisch C1, Deutsch B2",
     pitch:
       "Ich suche ab Januar 2027 eine Werkstudentenstelle in der Software- oder Webentwicklung. Am schnellsten erreichen Sie mich per E-Mail.",
   },
@@ -444,6 +446,7 @@ const de: Resume = {
     certificates:
       "Power BI Fundamentals, Excel und Microsoft Azure (DataCamp); Java, C++ sowie Git und GitHub (Codecademy).",
     languages: [
+      { name: "Persisch", label: "Muttersprache" },
       { name: "Englisch", level: "C1", label: "fließend" },
       { name: "Deutsch", level: "B2", label: "gute Kenntnisse" },
     ],
@@ -514,6 +517,7 @@ const de: Resume = {
   ui: {
     skipToContent: "Zum Inhalt springen",
     getInTouch: "Kontakt aufnehmen",
+    cv: "Lebenslauf (PDF)",
     portraitAlt: "Porträt von Parsa Motamed",
     headings: {
       about: "Über mich",

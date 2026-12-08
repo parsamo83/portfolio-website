@@ -7,7 +7,7 @@ import SkillsSection from "@/components/section/skills-section";
 import WorkSection from "@/components/section/work-section";
 import { getResume, PROFILE } from "@/data/resume";
 import { isLang } from "@/i18n";
-import { Mail } from "lucide-react";
+import { FileText, Mail } from "lucide-react";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 
@@ -58,6 +58,15 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
               <a className="btn btn-secondary" href={PROFILE.github} target="_blank" rel="noopener noreferrer">
                 <Icons.github />
                 GitHub
+              </a>
+              <a
+                className="btn btn-secondary"
+                href={`/cv/Parsa_Motamed_CV_${lang.toUpperCase()}.pdf`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FileText strokeWidth={1.8} aria-hidden="true" />
+                {ui.cv}
               </a>
             </div>
           </div>

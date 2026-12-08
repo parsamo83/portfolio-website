@@ -56,13 +56,16 @@ export type Resume = {
     used: { name: string; usedIn: Place[] }[];
     courses: string[];
     certificates: string;
-    languages: { name: string; level: string; label: string }[];
+    /** Leave out `level` for a native language: the scale shows full. */
+    languages: { name: string; level?: string; label: string }[];
   };
   projects: Project[];
   /** Labels for headings, buttons and other interface text. */
   ui: {
     skipToContent: string;
     getInTouch: string;
+    /** Label of the button that opens the CV PDF in public/cv/. */
+    cv: string;
     portraitAlt: string;
     headings: { about: string; work: string; education: string; skills: string; projects: string; contact: string };
     coursework: string;
