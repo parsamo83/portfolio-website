@@ -128,7 +128,6 @@ const en: Resume = {
       company: "AIESEC Düsseldorf",
       initials: "AI",
       title: "International Global Talent Associate",
-      kind: "Volunteer",
       dates: "Apr 2026 – Dec 2026",
       bullets: [
         "Research companies in the Düsseldorf region that could host international interns for 6 to 12 months, and find the right HR contacts through several channels, Apollo among them.",
@@ -139,7 +138,6 @@ const en: Resume = {
       company: "teamGLOBAL",
       initials: "TG",
       title: "Member, Germany (nationwide)",
-      kind: "Volunteer",
       dates: "Oct 2026 – now",
       bullets: [
         "Attend the conferences of this nationwide youth education network, coordinated by DENK GLOBAL! in Mannheim, and advocate for climate action, sustainability and fair globalization.",
@@ -394,7 +392,6 @@ const de: Resume = {
       company: "AIESEC Düsseldorf",
       initials: "AI",
       title: "International Global Talent Associate",
-      kind: "Ehrenamt",
       dates: "04/2026 – 12/2026",
       bullets: [
         "Recherche von Unternehmen in der Region Düsseldorf, die internationale Praktikantinnen und Praktikanten für 6 bis 12 Monate aufnehmen könnten, samt passender HR-Ansprechpersonen über verschiedene Kanäle, unter anderem Apollo.",
@@ -405,7 +402,6 @@ const de: Resume = {
       company: "teamGLOBAL",
       initials: "TG",
       title: "Mitglied, bundesweit",
-      kind: "Ehrenamt",
       dates: "10/2026 – heute",
       bullets: [
         "Teilnahme an den Konferenzen des bundesweiten Jugendbildungsnetzwerks, koordiniert von DENK GLOBAL! in Mannheim, und Engagement für Klimaschutz, Nachhaltigkeit und eine gerechte Globalisierung.",

@@ -12,7 +12,8 @@ export type Work = {
   company: string;
   initials: string;
   title: string;
-  kind: string;
+  /** Small badge next to the name, such as Internship. Leave out for none. */
+  kind?: string;
   dates?: string;
   /** Each bullet may contain [links](https://...) and **highlights**. */
   bullets?: string[];

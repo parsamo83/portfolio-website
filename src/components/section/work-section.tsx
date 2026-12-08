@@ -30,7 +30,7 @@ export default function WorkSection({ lang, group = "work" }: { lang: Lang; grou
             <div className="flex min-w-0 flex-col gap-1.5">
               <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
                 <h3 className="text-[1.0625rem] leading-snug font-[650]">{job.company}</h3>
-                <span className="badge">{job.kind}</span>
+                {job.kind && <span className="badge">{job.kind}</span>}
                 {job.dates && (
                   <span className="ml-auto text-sm whitespace-nowrap text-fg-muted tabular-nums">{job.dates}</span>
                 )}
